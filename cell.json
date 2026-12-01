@@ -1,0 +1,18 @@
+{
+  "cell": "AgileCell__Event__BlackHat-EU-2026",
+  "title": "Black Hat EU 2026",
+  "topic": "event",
+  "name": "blackhat-eu-2026",
+  "address": "https://blackhat-eu-2026.event.cells.sovereignweb.site",
+  "description": "The cell for Dinis Cruz's talk at Black Hat Europe 2026: the mapping, the talk's material and what follows it, from public sources.",
+  "lead": "cl-1.blackhat-eu@SovereignWebsite.dinis",
+  "maintainer": "conductor.c@SovereignWebsite.dinis",
+  "members": [],
+  "status": "forming",
+  "started": "",
+  "ends": "",
+  "outputs": {
+    "video": "GitHub Releases of this repository, one per approved version",
+    "working_media": "sgit vault (not git)"
+  }
+}
