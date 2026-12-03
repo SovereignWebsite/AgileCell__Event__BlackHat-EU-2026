@@ -9,6 +9,41 @@
       "id": "B1",
       "column": "todo",
       "what": "Write the brief"
+    },
+    {
+      "id": "B2",
+      "column": "doing",
+      "what": "Get a readable copy of the public schedule"
+    },
+    {
+      "id": "B3",
+      "column": "todo",
+      "what": "Data model"
+    },
+    {
+      "id": "B4",
+      "column": "todo",
+      "what": "Collect every briefing, summit session, Arsenal tool, keynote and training"
+    },
+    {
+      "id": "B5",
+      "column": "todo",
+      "what": "Views"
+    },
+    {
+      "id": "B6",
+      "column": "todo",
+      "what": "View"
+    },
+    {
+      "id": "B7",
+      "column": "todo",
+      "what": "Graph of speakers, organisations and topics"
+    },
+    {
+      "id": "B8",
+      "column": "todo",
+      "what": "My week"
     }
   ]
 }

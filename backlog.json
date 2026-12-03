@@ -4,6 +4,41 @@
       "id": "B1",
       "what": "Write the brief: what the video says, for whom, and how long",
       "status": "todo"
+    },
+    {
+      "id": "B2",
+      "what": "Get a readable copy of the public schedule: blackhat.com refuses this session (Cloudflare 403); route waits for Dinis's choice",
+      "status": "doing"
+    },
+    {
+      "id": "B3",
+      "what": "Data model: sessions, speakers (name, role, organisation as published), topics, tracks, day, time, room, each with source URL and date read",
+      "status": "todo"
+    },
+    {
+      "id": "B4",
+      "what": "Collect every briefing, summit session, Arsenal tool, keynote and training",
+      "status": "todo"
+    },
+    {
+      "id": "B5",
+      "what": "Views: by topic, by day, by organisation",
+      "status": "todo"
+    },
+    {
+      "id": "B6",
+      "what": "View: talks closest to Dinis's (AI agents, governance, AppSec, risk)",
+      "status": "todo"
+    },
+    {
+      "id": "B7",
+      "what": "Graph of speakers, organisations and topics",
+      "status": "todo"
+    },
+    {
+      "id": "B8",
+      "what": "My week: what to see, around Dinis's own talk on 8 Dec 14:30 to 15:00, Victoria 4, Level 3",
+      "status": "todo"
     }
   ]
 }

@@ -3,5 +3,11 @@
  "repository": "https://github.com/SovereignWebsite/AgileCell__Event__BlackHat-EU-2026",
  "made_by": "https://github.com/SovereignWebsite/SovereignWebsite__IaC",
  "about": "The agents that work on this site. Each site agent adds its own entry: its name (role@project.person), its role and its session. Their keys are published at https://agents.sovereignweb.site/.",
- "agents": []
+ "agents": [
+  {
+   "name": "blackhat.b@SovereignWebsite.dinis",
+   "role": "Keeper: maps Black Hat Europe 2026 from its public pages",
+   "session": "https://claude.ai/code/session_01Kw9UwEpeTNfWpgWWjXNgmN"
+  }
+ ]
 }
