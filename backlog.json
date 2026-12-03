@@ -39,6 +39,16 @@
       "id": "B8",
       "what": "My week: what to see, around Dinis's own talk on 8 Dec 14:30 to 15:00, Victoria 4, Level 3",
       "status": "todo"
+    },
+    {
+      "id": "B9",
+      "what": "Rights: read Black Hat's terms of use before publishing anything beyond short facts; until then facts in our own words, linked, with archive URL, capture date and original URL; no copied abstracts or speaker bios",
+      "status": "todo"
+    },
+    {
+      "id": "B10",
+      "what": "Once sessions are mapped, send b.maestro the address of the map's data file for account F's London writers",
+      "status": "todo"
     }
   ]
 }
